@@ -1,0 +1,47 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-D9voDGn5.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/cinematic.css": {
+    "file": "assets/cinematic-c0w0sFmV.css",
+    "name": "cinematic",
+    "names": [
+      "cinematic.css"
+    ],
+    "src": "resources/css/cinematic.css",
+    "isEntry": true
+  },
+  "resources/css/editorial.css": {
+    "file": "assets/editorial-BU99kR_x.css",
+    "name": "editorial",
+    "names": [
+      "editorial.css"
+    ],
+    "src": "resources/css/editorial.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-DlT1g1Z6.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/cinematic.js": {
+    "file": "assets/cinematic-ChrFs3A1.js",
+    "name": "cinematic",
+    "src": "resources/js/cinematic.js",
+    "isEntry": true
+  },
+  "resources/js/editorial.js": {
+    "file": "assets/editorial-DRFY0iFF.js",
+    "name": "editorial",
+    "src": "resources/js/editorial.js",
+    "isEntry": true
+  }
+}
